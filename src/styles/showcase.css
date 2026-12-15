@@ -1,0 +1,410 @@
+/* ==========================================================================
+   GreenMart Studio Showcase Shell & Responsive Mobile Fullscreen Mode
+   ========================================================================== */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: var(--gm-font);
+  background: #EEF3EC;
+  color: var(--gm-ink);
+}
+
+.studio-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  grid-template-rows: 58px 1fr;
+}
+
+/* Top Bar */
+.studio-header {
+  grid-column: 1 / -1;
+  background: var(--gm-pine);
+  color: #FFFFFF;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.studio-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.studio-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--gm-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gm-lime);
+}
+.studio-title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.studio-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--gm-lime);
+  color: var(--gm-ink);
+}
+.studio-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.studio-btn {
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 140ms;
+}
+.studio-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.studio-btn.accent {
+  background: var(--gm-lime);
+  border-color: var(--gm-lime);
+  color: var(--gm-ink);
+}
+
+/* Left Screen Directory Sidebar */
+.studio-sidebar {
+  background: #FFFFFF;
+  border-right: 1px solid var(--gm-border);
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 58px);
+  position: sticky;
+  top: 58px;
+}
+.sidebar-head {
+  padding: 14px 16px 10px;
+  border-bottom: 1px solid var(--gm-divider);
+}
+.sidebar-search {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 11px;
+  border: 1px solid var(--gm-border);
+  background: var(--gm-canvas);
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--gm-ink);
+  outline: none;
+  margin-bottom: 10px;
+}
+.sidebar-search:focus {
+  border-color: var(--gm-primary);
+}
+.flow-shortcuts {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.flow-pill {
+  border: none;
+  background: var(--gm-sage);
+  color: var(--gm-primary);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 5px 9px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.flow-pill:hover {
+  background: var(--gm-lime);
+  color: var(--gm-ink);
+}
+.sidebar-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 12px 20px;
+}
+.subsys-group {
+  margin-bottom: 12px;
+}
+.subsys-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--gm-ink-muted);
+  padding: 6px 8px 4px;
+  display: flex;
+  justify-content: space-between;
+}
+.screen-nav-btn {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 7px 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--gm-ink);
+  cursor: pointer;
+  text-align: left;
+}
+.screen-nav-btn:hover {
+  background: var(--gm-canvas);
+}
+.screen-nav-btn.active {
+  background: var(--gm-sage);
+  color: var(--gm-primary);
+  font-weight: 700;
+}
+.screen-id-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  min-width: 26px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--gm-canvas);
+  border: 1px solid var(--gm-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gm-ink-sub);
+}
+.screen-nav-btn.active .screen-id-tag {
+  background: var(--gm-primary);
+  border-color: var(--gm-primary);
+  color: #FFFFFF;
+}
+
+/* Center Device Stage */
+.studio-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 24px 32px;
+  gap: 14px;
+  overflow-y: auto;
+}
+.stage-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.stage-crumb {
+  background: #FFFFFF;
+  border: 1px solid var(--gm-border);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gm-ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.stage-pager {
+  display: inline-flex;
+  gap: 6px;
+}
+.stage-pager button {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--gm-border);
+  background: #FFFFFF;
+  color: var(--gm-ink);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.stage-pager button:hover {
+  background: var(--gm-sage);
+  color: var(--gm-primary);
+}
+
+/* iPhone 14/15 Bezel */
+.iphone-bezel {
+  padding: 13px;
+  border-radius: 56px;
+  background: linear-gradient(155deg, #27332F 0%, #101815 65%, #1E2824 100%);
+  box-shadow: var(--gm-shadow-phone);
+  position: relative;
+}
+.iphone-notch {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 112px;
+  height: 28px;
+  border-radius: 999px;
+  background: #090D0B;
+  z-index: 30;
+  pointer-events: none;
+}
+.iphone-inner {
+  border-radius: 44px;
+  overflow: hidden;
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background: var(--gm-canvas);
+}
+
+/* Clean Screenshot Mode (?screenshot=1) — renders pure 390x844 app */
+body.mode-clean {
+  background: var(--gm-canvas);
+  width: 390px;
+  height: 844px;
+  overflow: hidden;
+}
+body.mode-clean .studio-header,
+body.mode-clean .studio-sidebar,
+body.mode-clean .stage-meta,
+body.mode-clean .iphone-notch,
+body.mode-clean .mobile-drawer-fab {
+  display: none !important;
+}
+body.mode-clean .studio-shell {
+  display: block;
+  min-height: 844px;
+}
+body.mode-clean .studio-stage {
+  padding: 0;
+  margin: 0;
+}
+body.mode-clean .iphone-bezel {
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+body.mode-clean .iphone-inner,
+body.mode-clean .phone-screen {
+  width: 390px !important;
+  height: 844px !important;
+  border-radius: 0 !important;
+}
+
+/* Mobile Fullscreen / Native Device Mode */
+.mobile-drawer-fab {
+  display: none;
+}
+
+body.mode-mobile .studio-header,
+body.mode-mobile .studio-sidebar,
+body.mode-mobile .stage-meta {
+  display: none;
+}
+body.mode-mobile .studio-shell {
+  display: flex;
+  justify-content: center;
+  background: var(--gm-canvas);
+}
+body.mode-mobile .studio-stage {
+  padding: 0;
+  width: 100%;
+  max-width: 430px;
+}
+body.mode-mobile .iphone-bezel {
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  width: 100%;
+}
+body.mode-mobile .iphone-notch {
+  display: none;
+}
+body.mode-mobile .iphone-inner,
+body.mode-mobile .phone-screen {
+  width: 100%;
+  max-width: 430px;
+  height: 100dvh;
+  border-radius: 0;
+}
+body.mode-mobile .mobile-drawer-fab {
+  display: inline-flex;
+  position: fixed;
+  right: 12px;
+  top: 52px;
+  z-index: 60;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(11, 58, 45, 0.9);
+  color: var(--gm-lime);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .studio-shell {
+    grid-template-columns: 1fr;
+  }
+  .studio-sidebar {
+    display: none;
+  }
+  .studio-sidebar.open-drawer {
+    display: flex;
+    position: fixed;
+    inset: 58px 0 0 0;
+    z-index: 80;
+    height: calc(100dvh - 58px);
+  }
+  .mobile-drawer-fab {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-header, .stage-meta, .iphone-notch {
+    display: none;
+  }
+  .studio-stage {
+    padding: 0;
+  }
+  .iphone-bezel {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    width: 100%;
+  }
+  .iphone-inner, .phone-screen {
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+  }
+}

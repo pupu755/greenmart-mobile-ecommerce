@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenMart · UX/UI Design Case Study Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/tokens.css" />
+  <style>
+    body { margin: 0; font-family: var(--gm-font); background: var(--gm-canvas); color: var(--gm-ink); line-height: 1.6; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header.nav { background: var(--gm-pine); color: #FFF; padding: 16px 0; position: sticky; top: 0; z-index: 20; }
+    header.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .nav-links a { color: #FFF; text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 13px; border-radius: 10px; background: rgba(255,255,255,0.09); }
+    .nav-links a.cta { background: var(--gm-lime); color: var(--gm-ink); }
+    .hero { background: linear-gradient(155deg, var(--gm-pine) 0%, var(--gm-primary) 100%); color: #FFF; padding: 64px 0 56px; }
+    .hero h1 { font-size: clamp(28px, 4.5vw, 44px); line-height: 1.15; letter-spacing: -0.025em; margin: 10px 0 14px; }
+    .hero p { max-width: 680px; color: #CBE1D7; font-size: 16px; margin: 0 0 26px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-top: 28px; }
+    .kpi { background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.14); border-radius: 18px; padding: 18px; }
+    .kpi strong { display: block; font-size: 28px; color: var(--gm-lime); line-height: 1.1; }
+    .kpi span { font-size: 13px; color: #D4E6DE; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--gm-border); }
+    h2 { font-size: 26px; letter-spacing: -0.02em; margin: 6px 0 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card { background: #FFF; border: 1px solid var(--gm-border); border-radius: 20px; padding: 20px; }
+    .swatch-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 12px; }
+    .swatch { border-radius: 16px; overflow: hidden; border: 1px solid var(--gm-border); background: #FFF; }
+    .swatch-top { height: 64px; }
+    .swatch-meta { padding: 10px 12px; font-size: 12.5px; }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 99px; font-size: 11.5px; font-weight: 700; background: var(--gm-sage); color: var(--gm-primary); }
+    .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 16px; }
+    .shot { background: #FFF; border: 1px solid var(--gm-border); border-radius: 18px; padding: 10px; text-align: center; }
+    .shot img { width: 100%; border-radius: 12px; border: 1px solid var(--gm-divider); display: block; margin-bottom: 8px; }
+    .shot span { font-size: 12.5px; font-weight: 700; color: var(--gm-ink-sub); }
+    footer { padding: 36px 0; text-align: center; font-size: 13.5px; color: var(--gm-ink-sub); }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <div class="brand">GreenMart · UX/UI Case Study (IN414706)</div>
+      <div class="nav-links">
+        <a href="./index.html" class="cta">Mở 63 Màn Hình Code</a>
+        <a href="https://www.figma.com/proto/eniq8Cn1p6uR6BfOFlaSmS/GREENMART_NEW?node-id=18-964&page-id=2%3A2&starting-point-node-id=18%3A964&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener">High-Fi Prototype</a>
+        <a href="https://www.figma.com/proto/eniq8Cn1p6uR6BfOFlaSmS/GREENMART_NEW?node-id=16-164&page-id=2%3A2&starting-point-node-id=16%3A164&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener">Low-Fi Prototype</a>
+        <a href="https://github.com/pupu755/greenmart-mobile-ecommerce" target="_blank" rel="noopener">Source Code</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag" style="background:rgba(217,245,124,0.18);color:var(--gm-lime)">SDG 12 · Tiêu dùng & Sản xuất có trách nhiệm · SDG 3</span>
+      <h1>GreenMart — Mobile E-Commerce Nông Sản Hữu Cơ</h1>
+      <p>“Từ nông trại, tới bàn ăn — Tươi mỗi ngày. Sống xanh hơn.” Giải pháp đặt mua nông sản tươi chuẩn VietGAP trong dưới 2 phút, giao lạnh 60 phút và khuyến khích thói quen sống xanh qua hệ điểm GreenPoints.</p>
+      <div class="kpi-grid">
+        <div class="kpi"><strong>104</strong><span>Màn hình High-Fi Figma (≥100)</span></div>
+        <div class="kpi"><strong>63</strong><span>Màn hình hiện thực bằng Code (≥50)</span></div>
+        <div class="kpi"><strong>N = 40</strong><span>Người dùng khảo sát thực tế</span></div>
+        <div class="kpi"><strong>20 Apps</strong><span>Phân tích đối thủ thị trường</span></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section>
+      <span class="tag">01 · Nghiên cứu UX & Vấn đề</span>
+      <h2>Nỗi đau của người tiêu dùng đô thị</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Phát hiện từ khảo sát N = 40</h3>
+          <ul>
+            <li><strong>87,5%</strong> muốn hoàn tất đặt rau củ tươi trong dưới 2 phút.</li>
+            <li><strong>85,0%</strong> cần minh bạch nguồn gốc nông trại & chứng nhận VietGAP.</li>
+            <li><strong>75,0%</strong> đánh giá cao gợi ý công thức nấu nhanh 15–20p & tích điểm đổi quà xanh.</li>
+            <li><strong>35,0%</strong> khó chịu vì bị tự ý đổi món khi hết hàng; <strong>27,5%</strong> gặp giao chậm giờ nấu cơm tối.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Định vị giải pháp GreenMart</h3>
+          <p>Dựa trên phân tích <strong>20 ứng dụng thực tế</strong> (Bách Hóa Xanh, WinMart, GrabMart, ShopeeFood, Farmers Market, Organica…), GreenMart lấp khoảng trống giao lạnh <strong>60 phút</strong>, bảng <strong>dinh dưỡng / 100g</strong> minh bạch, cơ chế <strong>không tự ý đổi món</strong> và theo dõi bản đồ GPS 5 bước (#GM2411).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="tag">02 · Hệ thống thiết kế (Design System)</span>
+      <h2>Bảng màu 60 · 30 · 10 & Chuẩn tương phản WCAG 2.1</h2>
+      <div class="swatch-row">
+        <div class="swatch"><div class="swatch-top" style="background:#F7F8F2"></div><div class="swatch-meta"><strong>#F7F8F2</strong><br/>Botanical Ivory (60%)</div></div>
+        <div class="swatch"><div class="swatch-top" style="background:#005941"></div><div class="swatch-meta"><strong>#005941</strong><br/>Forest Primary (CTA 8.38:1)</div></div>
+        <div class="swatch"><div class="swatch-top" style="background:#0B3A2D"></div><div class="swatch-meta"><strong>#0B3A2D</strong><br/>Deep Pine (Dark Card)</div></div>
+        <div class="swatch"><div class="swatch-top" style="background:#D9F57C"></div><div class="swatch-meta"><strong>#D9F57C</strong><br/>Fresh Lime (Active Pill)</div></div>
+        <div class="swatch"><div class="swatch-top" style="background:#E8F0E5"></div><div class="swatch-meta"><strong>#E8F0E5</strong><br/>Soft Sage (Surface Phụ)</div></div>
+        <div class="swatch"><div class="swatch-top" style="background:#ED5A40"></div><div class="swatch-meta"><strong>#ED5A40</strong><br/>Organic Coral (Alert/Sale)</div></div>
+      </div>
+    </section>
+
+    <section>
+      <span class="tag">03 · Kiểm thử & Cải tiến Before → After</span>
+      <h2>2 Cải tiến trọng tâm đã triển khai trong Figma & Code</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Màn hình 23 · Chi tiết sản phẩm</h3>
+          <p><strong>Trước:</strong> Người dùng phải cuộn sâu mới thấy thông tin dinh dưỡng và công thức nấu ăn.</p>
+          <p><strong>Sau:</strong> Thu gọn khung ảnh, đặt 2 lối tắt trực quan <em>Dinh dưỡng / 100g</em> & <em>Công thức nấu ăn</em> ngay trên màn hình đầu, mở rộng cụm chọn số lượng <code>− 1 +</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Màn hình 34 · Thanh toán</h3>
+          <p><strong>Trước:</strong> Nhãn “Thời gian” và “Voucher” chung chung, dễ gây bối rối trạng thái mã đã áp.</p>
+          <p><strong>Sau:</strong> Đổi thành <em>Giờ giao hàng</em> tường minh và nổi bật khung <em>Mã giảm giá · Đã áp dụng (GREEN30 −30.000đ)</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="tag">04 · Hiện thực giao diện (Figma → Code)</span>
+      <h2>63 Màn Hình HTML / CSS / JavaScript Chuẩn 390×844 px</h2>
+      <p>Toàn bộ 8 phân hệ được hiện thực theo cấu trúc mô-đun sạch (`tokens.css`, `components.css`, 8 file màn hình theo phân hệ) và tương tác trực tiếp ngay trên trình duyệt & điện thoại.</p>
+      <div class="shot-grid">
+        <div class="shot"><img src="./screenshots/code_11_home.png" alt="Màn hình 11 Trang chủ" /><span>11 · Trang chủ</span></div>
+        <div class="shot"><img src="./screenshots/code_23_product_detail.png" alt="Màn hình 23 Chi tiết sản phẩm" /><span>23 · Chi tiết SP (After)</span></div>
+        <div class="shot"><img src="./screenshots/code_31_cart.png" alt="Màn hình 31 Giỏ hàng" /><span>31 · Giỏ hàng</span></div>
+        <div class="shot"><img src="./screenshots/code_34_checkout.png" alt="Màn hình 34 Thanh toán" /><span>34 · Thanh toán (After)</span></div>
+        <div class="shot"><img src="./screenshots/code_43_tracking.png" alt="Màn hình 43 Theo dõi GPS" /><span>43 · Theo dõi #GM2411</span></div>
+      </div>
+    </section>
+
+    <section>
+      <span class="tag">05 · Thành viên nhóm (5 thành viên · IN414706)</span>
+      <h2>Đội ngũ thực hiện dự án GreenMart</h2>
+      <div class="grid-3">
+        <div class="card"><strong>Phạm Nguyễn Hoàng Nam</strong><br/>MSSV: 0024418645<br/><span style="color:var(--gm-ink-sub);font-size:13px">Figma + Code + Thuyết trình</span></div>
+        <div class="card"><strong>Lê Văn Nam Anh</strong><br/>MSSV: 0022411346<br/><span style="color:var(--gm-ink-sub);font-size:13px">Figma + Code + Thuyết trình</span></div>
+        <div class="card"><strong>Bùi Trung Tín</strong><br/>MSSV: 0024416184<br/><span style="color:var(--gm-ink-sub);font-size:13px">UX Research + PowerPoint + Web UI + Thuyết trình</span></div>
+        <div class="card"><strong>Thái Văn Toàn</strong><br/>MSSV: 0024419416<br/><span style="color:var(--gm-ink-sub);font-size:13px">Phác thảo app + Thuyết trình</span></div>
+        <div class="card"><strong>Võ Văn Toàn</strong><br/>MSSV: 0024417563<br/><span style="color:var(--gm-ink-sub);font-size:13px">Hỗ trợ PPT, tư liệu + Thuyết trình</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    GreenMart · Mobile E-Commerce UX/UI Project · Lớp IN414706 · Giảng viên hướng dẫn: Lý Quỳnh Trân
+  </footer>
+</body>
+</html>

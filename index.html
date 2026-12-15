@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GreenMart · Mobile E-Commerce UI (63 Màn Hình Code · IN414706)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/tokens.css" />
+  <link rel="stylesheet" href="./src/styles/components.css" />
+  <link rel="stylesheet" href="./src/styles/showcase.css" />
+</head>
+<body>
+  <script>if (new URLSearchParams(location.search).get('screenshot') === '1') document.body.classList.add('mode-clean');</script>
+  <div class="studio-shell">
+    <header class="studio-header">
+      <div class="studio-brand">
+        <span class="studio-logo" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.5 5.1-6.5"/></svg>
+        </span>
+        <span class="studio-title">GreenMart · Mobile E-Commerce</span>
+        <span class="studio-badge">63 / 50 màn hình Code</span>
+      </div>
+      <div class="studio-actions">
+        <button id="btn-toggle-mobile" class="studio-btn" type="button">Chế độ điện thoại</button>
+        <a class="studio-btn" href="./portfolio.html">UX/UI Portfolio</a>
+        <a class="studio-btn" href="https://www.figma.com/proto/eniq8Cn1p6uR6BfOFlaSmS/GREENMART_NEW?node-id=18-964&page-id=2%3A2&starting-point-node-id=18%3A964&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener">Figma Prototype</a>
+        <a class="studio-btn accent" href="https://github.com/pupu755/greenmart-mobile-ecommerce" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </header>
+
+    <aside id="studio-sidebar" class="studio-sidebar" aria-label="Danh sách 63 màn hình GreenMart">
+      <div class="sidebar-head">
+        <input id="sidebar-search" class="sidebar-search" type="search" placeholder="Tìm nhanh trong 63 màn hình…" />
+        <div class="flow-shortcuts">
+          <button class="flow-pill" data-nav="01">Splash</button>
+          <button class="flow-pill" data-nav="11">Trang chủ</button>
+          <button class="flow-pill" data-nav="23">Chi tiết (After)</button>
+          <button class="flow-pill" data-nav="34">Thanh toán (After)</button>
+          <button class="flow-pill" data-nav="43">GPS #GM2411</button>
+          <button class="flow-pill" data-nav="55">GreenPoints</button>
+        </div>
+      </div>
+      <div id="sidebar-list" class="sidebar-list"></div>
+    </aside>
+
+    <main class="studio-stage">
+      <div class="stage-meta">
+        <div id="stage-crumb" class="stage-crumb">#11 · Trang chủ (Home)</div>
+        <div class="stage-pager">
+          <button id="btn-prev" type="button">‹ Màn trước</button>
+          <button id="btn-next" type="button">Màn sau ›</button>
+        </div>
+      </div>
+
+      <div class="iphone-bezel">
+        <div class="iphone-notch" aria-hidden="true"></div>
+        <div id="app-viewport" class="iphone-inner"></div>
+      </div>
+    </main>
+  </div>
+
+  <button id="mobile-drawer-fab" class="mobile-drawer-fab" type="button">63 Màn hình</button>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
